@@ -1,0 +1,51 @@
+Ce este OpenGL
+
+OpenGL (Open Graphics Library) este o bibliotecă grafică multiplatformă folosită pentru crearea aplicațiilor 2D și 3D. A fost creată în 1992 de Silicon Graphics (SGI) și este administrată astăzi de Khronos Group.
+Permite accesul direct la placa video pentru randarea rapidă a scenelor grafice.
+
+Tehnologii derivate
+
+OpenGL ES – versiune pentru dispozitive mobile (Android, iOS).
+
+WebGL – permite randare 3D direct în browser.
+
+Vulkan – succesor modern al OpenGL, mai rapid și eficient, dar mai dificil de programat.
+
+Puncte tari și puncte slabe
+
+Puncte tari:
+
+Portabil (merge pe toate sistemele de operare);
+
+Gratuit și standard deschis;
+
+Ușor de învățat, ideal pentru educație;
+
+Suportat pe aproape toate plăcile grafice.
+
+Puncte slabe:
+
+Arhitectură mai veche comparativ cu Vulkan;
+
+Performanță variabilă în funcție de drivere;
+
+Control limitat asupra hardware-ului grafic.
+
+Modelul de automat cu stări finite
+
+OpenGL funcționează ca un automat cu stări finite:
+API-ul reține o serie de „stări” (culoare curentă, shader activ, textură etc.).
+Fiecare apel de funcție modifică sau folosește aceste stări.
+
+Avantaj: simplifică desenarea obiectelor.
+Dezavantaj: schimbările frecvente de stare pot scădea performanța și pot genera erori dacă nu sunt gestionate corect.
+
+Opinii personale
+
+Consider că OpenGL este foarte bun pentru învățare și proiecte educaționale, dar pentru aplicații complexe și jocuri moderne, Vulkan sau DirectX 12 sunt opțiuni mai potrivite.
+Totuși, OpenGL rămâne o bază solidă pentru înțelegerea graficii 3D.
+
+Concluzie
+
+OpenGL a pus bazele graficii 3D moderne.
+Deși este mai vechi, continuă să fie util datorită simplității, portabilității și valorii educative.
